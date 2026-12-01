@@ -1,0 +1,27 @@
+{
+  "apps": {
+    "hita-android": {
+      "dau": 553,
+      "rolling_30d_active_installs": 950,
+      "rolling_7d_active_installs": 790,
+      "sessions_started": 1004,
+      "status": "available"
+    }
+  },
+  "coverage": "production v2 clients with analytics enabled; installations, not people; legacy and service traffic excluded from active metrics",
+  "data_as_of": "2026-12-01T16:01:07.737908213Z",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T16:01:19.185313904Z",
+  "metric_version": "foreground_installs_v2",
+  "period_end": "2026-12-01",
+  "period_start": "2026-12-01",
+  "privacy": {
+    "breakdowns": "private_only",
+    "minimum_installs": 20,
+    "suppressed_values": "null_not_zero"
+  },
+  "schema_version": 2,
+  "snapshot_id": "7cde8ff49c046192090b4ed633ab6a9e358c6f9aa29d74076072d94e47f24aaa",
+  "status": "provisional",
+  "timezone": "Asia/Shanghai"
+}
