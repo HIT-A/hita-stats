@@ -9,9 +9,9 @@
     }
   },
   "coverage": "production v2 clients with analytics enabled; installations, not people; legacy and service traffic excluded from active metrics",
-  "data_as_of": "2026-12-01T00:00:54.550496773Z",
+  "data_as_of": "2026-12-01T00:11:14.943277381Z",
   "date": "2026-09-27",
-  "generated_at": "2026-12-01T00:01:19.543729263Z",
+  "generated_at": "2026-12-01T00:11:19.36037872Z",
   "metric_version": "foreground_installs_v2",
   "period_end": "2026-09-27",
   "period_start": "2026-09-27",
@@ -21,7 +21,7 @@
     "suppressed_values": "null_not_zero"
   },
   "schema_version": 2,
-  "snapshot_id": "91e44c12938231ed99e9756b8f074b9637b92bee9d5b100e420dba6c8057343b",
+  "snapshot_id": "4bd2dbb948f8702cd9bd90b2a88cbff6b52a459edb09871d6817370eae879592",
   "status": "final",
   "timezone": "Asia/Shanghai"
 }
