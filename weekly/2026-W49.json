@@ -1,6 +1,6 @@
 {
   "dau": {
-    "hita-android": 243
+    "hita-android": 247
   },
   "meta": {
     "schema_version": 1,
@@ -11,7 +11,7 @@
     "invalid_records": 0,
     "duplicate_records": 0,
     "missing_event_ids": 0,
-    "snapshot_id": "f1b3e09fdc378fac6af30220750ee83b211ad037cf1be2ff03ce76cab1de1251"
+    "snapshot_id": "439ea0ce7fc1c18358ec6ea1d1af7040c9a1725363af3172a0469bd0af188896"
   },
   "privacy": {
     "breakdowns": "private_only",
@@ -21,6 +21,6 @@
   "range": "2026-11-30 ~ 2026-12-06",
   "week": "2026-W49",
   "weekly_active_installs": {
-    "hita-android": 243
+    "hita-android": 247
   }
 }
