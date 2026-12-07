@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-06",
+  "dau": {
+    "hita-android": 145
+  },
+  "meta": {
+    "schema_version": 1,
+    "metric_version": "legacy_receipt_installs_v2",
+    "timezone": "UTC",
+    "time_basis": "received_at",
+    "status": "final",
+    "invalid_records": 0,
+    "duplicate_records": 0,
+    "missing_event_ids": 0,
+    "snapshot_id": "b363bfa5ce006fba690a00fc90447e759645e86e53f62a4dd6cdb8e7edd50822"
+  },
+  "privacy": {
+    "breakdowns": "private_only",
+    "minimum_installs": 20,
+    "suppressed_values": "null_not_zero"
+  }
+}
